@@ -1,340 +1,252 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tour appversion="6.1.11" apprev="18043" start="node2">
-  <panorama id="node2" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
+<tour start="node2" appversion="6.1.11" apprev="18043">
+  <panorama hideabout="1" id="node2">
+    <input overlap="1" levelingroll="0" levelingpitch="0" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="4774" levelbias="0.400" width="4774" levelbiashidpi="1.000">
+      <level predecode="0" height="4774" width="4774" preload="0"/>
+      <level predecode="0" height="2387" width="2387" preload="0"/>
+      <level predecode="0" height="1193" width="1193" preload="0"/>
+      <level predecode="0" height="596" width="596" preload="0"/>
+      <level predecode="1" height="298" width="298" preload="1"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="0" pan="-13" projection="4"/>
+      <flyin fov="100" tilt="0" pan="-13" projection="4"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fov="130" scaletofit="1" tilt="90" pan="360" fovstereographic="270" fovfisheye="360"/>
     </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node2" source="" description=" opendoor" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Прихожая" author="ShardakovDmitriy" info="" tags=""/>
+    <userdata author="ShardakovDmitriy" info="" latitude="" source="" datetime="22.12.2026 2:12" longitude="" customnodeid="" title="Прихожая" description=" opendoor" tags="" nodeid="node2" copyright="ShardakovDmitriy" comment="" heading="0"/>
     <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point02" description="" pan="-23.76" target="0.0/0.0/120.0" skinid="ht_node" tilt="0" url="{node6}" title="Детская"/>
-      <hotspot id="Point03" description="" pan="-228.49" target="" skinid="ht_node" tilt="0" url="{node3}" title="Ванная комната"/>
-      <hotspot id="Point04" description="" pan="-77.62" target="-89.6/-5.3/120.0" skinid="ht_node" tilt="0" url="{node4}" title="Гостиная"/>
-      <hotspot id="Point01" description="" pan="-339.45" target="0.0/0.0/120.0" skinid="ht_node" tilt="0" url="{node7}" title="Спальня"/>
-      <polyhotspot id="PolyOpen" description="" target="" bordercolor="0x0000ff" backgroundalpha="0.25098" backgroundcolor="0x0000ff" url="{node1}" title="Закрыть двери" borderalpha="1">
-        <polystring>-328.61/19.56|-352.78/24.94|-352.78/-38.7|-328.47/-31.26|-328.47/-31.26</polystring>
-      </polyhotspot>
-      <polyhotspot id="PolyOpen" description="" target="" bordercolor="0x0000ff" backgroundalpha="0.25098" backgroundcolor="0x0000ff" url="{node1}" title="Закрыть двери" borderalpha="1">
-        <polystring>-7.77/26.28|-40.81/23.36|-40.81/-37.53|-7.77/-40.55</polystring>
-      </polyhotspot>
-      <polyhotspot id="PolyOpen" description="" target="" bordercolor="0x0000ff" backgroundalpha="0.25098" backgroundcolor="0x0000ff" url="{node1}" title="Закрыть двери" borderalpha="1">
-        <polystring>-215.31/36.09|-244.97/26.04|-269.02/30.44|-268.84/-47.52|-241.91/-40.32|-215.59/-50.44</polystring>
-      </polyhotspot>
+      <label backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" width="180" background="1" bordercolor="0x000000" enabled="0" textalpha="1" border="1" borderradius="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot url="{node6}" id="Point02" tilt="0" pan="-24.42" title="Детская" description="" target="-24.4/0.0/100.0" skinid="ht_node"/>
+      <hotspot url="{node3}" id="Point03" tilt="0" pan="-224.17" title="Ванная комната" description="" target="2.0/0.0/100.0" skinid="ht_node"/>
+      <hotspot url="{node4}" id="Point04" tilt="0" pan="-78.65" title="Гостиная" description="" target="-78.7/0.0/100.0" skinid="ht_node"/>
+      <hotspot url="{node8}" id="Point01" tilt="0" pan="-340.53" title="Спальня" description="" target="19.5/0.0/100.0" skinid="ht_node"/>
     </hotspots>
     <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
+      <sound keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3" mode="0" id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" loop="-1"/>
     </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
+    <transition zoomoutpause="0" zoomspeed="1" zoomin="0" softedge="0" zoomfov="20" type="crossdissolve" zoomafterinfov="90" zoomout="0" blendtime="0.3" zoomafteroutfov="20" blendcolor="0x000000" enabled="1"/>
+    <autorotate delay="6.00" returntohorizon="3.000" startloaded="0" useanimation="0" noderandom="0" nodefilter="" nodedelay="0.00" enabled="1" speed="0.040"/>
+    <soundstransition crossfade="0" transitiontime="2" enabled="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" speedwheel="1" hideabout="1" contextprojections="0" lockedwheel="0" invertwheel="0" lockedmouse="0" lockedkeyboardzoom="0" contextfullscreen="1" dblclickfullscreen="0" simulatemass="1" invertcontrol="1" rubberband="1" sensitivity="8"/>
   </panorama>
-  <panorama id="node1" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
+  <panorama hideabout="1" id="node3">
+    <input overlap="1" levelingroll="0" levelingpitch="0" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="4774" levelbias="0.400" width="4774" levelbiashidpi="1.000">
+      <level predecode="0" height="4774" width="4774" preload="0"/>
+      <level predecode="0" height="2387" width="2387" preload="0"/>
+      <level predecode="0" height="1193" width="1193" preload="0"/>
+      <level predecode="0" height="596" width="596" preload="0"/>
+      <level predecode="1" height="298" width="298" preload="1"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="0" pan="2" projection="4"/>
+      <flyin fov="100" tilt="0" pan="2" projection="4"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fov="130" scaletofit="1" tilt="90" pan="360" fovstereographic="270" fovfisheye="360"/>
     </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node1" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Прихожая" author="ShardakovDmitriy" info="" tags=""/>
+    <userdata author="ShardakovDmitriy" info="" latitude="" source="" datetime="22.12.2026 2:12" longitude="" customnodeid="" title="Ванная комната" description="" tags="" nodeid="node3" copyright="ShardakovDmitriy" comment="" heading="0"/>
     <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point02" description="" pan="-25.08" target="0.0/0.0/120.0" skinid="ht_node" tilt="0" url="{node6}" title="Детская"/>
-      <hotspot id="Point03" description="" pan="-231.42" target="" skinid="ht_node" tilt="0" url="{node3}" title="Ванная комната"/>
-      <hotspot id="Point04" description="" pan="-81.53" target="-89.6/-5.3/120.0" skinid="ht_node" tilt="0" url="{node4}" title="Гостиная"/>
-      <hotspot id="Point01" description="" pan="-341.45" target="0.0/0.0/120.0" skinid="ht_node" tilt="0" url="{node7}" title="Спальня"/>
-      <polyhotspot id="PolyClosed" description="" target="" bordercolor="0x0000ff" backgroundalpha="0.25098" backgroundcolor="0x0000ff" url="{node2}" title="Открыть двери" borderalpha="1">
-        <polystring>-328.59/19.54|-353.18/24.78|-352.82/-38.06|-328.59/-30.88|-328.59/-30.88</polystring>
-      </polyhotspot>
-      <polyhotspot id="PolyClosed" description="" target="" bordercolor="0x0000ff" backgroundalpha="0.25098" backgroundcolor="0x0000ff" url="{node2}" title="Открыть двери" borderalpha="1">
-        <polystring>-7.59/26.29|-40.6/23.79|-41.13/-36.76|-7.4/-40.03</polystring>
-      </polyhotspot>
-      <polyhotspot id="PolyClosed" description="" target="" bordercolor="0x0000ff" backgroundalpha="0.25098" backgroundcolor="0x0000ff" url="{node2}" title="Открыть двери" borderalpha="1">
-        <polystring>-215.13/36.08|-244.86/25.9|-244.59/-40.14|-215.18/-51.14|-215.18/-51.14</polystring>
-      </polyhotspot>
+      <label backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" width="180" background="1" bordercolor="0x000000" enabled="0" textalpha="1" border="1" borderradius="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot url="{node2}" id="Point01" tilt="0" pan="-121.81" title="Прихожая" description="" target="-13.0/0.0/100.0" skinid="ht_node"/>
     </hotspots>
     <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
+      <sound keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3" mode="0" id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" loop="-1"/>
     </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
+    <transition zoomoutpause="0" zoomspeed="1" zoomin="0" softedge="0" zoomfov="20" type="crossdissolve" zoomafterinfov="90" zoomout="0" blendtime="0.3" zoomafteroutfov="20" blendcolor="0x000000" enabled="1"/>
+    <autorotate delay="6.00" returntohorizon="3.000" startloaded="0" useanimation="0" noderandom="0" nodefilter="" nodedelay="0.00" enabled="1" speed="0.040"/>
+    <soundstransition crossfade="0" transitiontime="2" enabled="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" speedwheel="1" hideabout="1" contextprojections="0" lockedwheel="0" invertwheel="0" lockedmouse="0" lockedkeyboardzoom="0" contextfullscreen="1" dblclickfullscreen="0" simulatemass="1" invertcontrol="1" rubberband="1" sensitivity="8"/>
   </panorama>
-  <panorama id="node3" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
+  <panorama hideabout="1" id="node4">
+    <input overlap="1" levelingroll="0" levelingpitch="0" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="4774" levelbias="0.400" width="4774" levelbiashidpi="1.000">
+      <level predecode="0" height="4774" width="4774" preload="0"/>
+      <level predecode="0" height="2387" width="2387" preload="0"/>
+      <level predecode="0" height="1193" width="1193" preload="0"/>
+      <level predecode="0" height="596" width="596" preload="0"/>
+      <level predecode="1" height="298" width="298" preload="1"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="-1" pan="0" projection="4"/>
+      <flyin fov="100" tilt="-1" pan="0" projection="4"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fov="130" scaletofit="1" tilt="90" pan="360" fovstereographic="270" fovfisheye="360"/>
     </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node3" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Ванная комната" author="ShardakovDmitriy" info="" tags=""/>
+    <userdata author="ShardakovDmitriy" info="" latitude="" source="" datetime="22.12.2026 2:12" longitude="" customnodeid="" title="Гостиная" description="" tags="" nodeid="node4" copyright="ShardakovDmitriy" comment="" heading="0"/>
     <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point01" description="" pan="-102.07" target="-13.3/-2.0/120.0" skinid="ht_node" tilt="0" url="{node1}" title="Прихожая"/>
+      <label backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" width="180" background="1" bordercolor="0x000000" enabled="0" textalpha="1" border="1" borderradius="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot url="{node5}" id="Point02" tilt="0" pan="-0.22" title="Гостиная" description="" target="9.0/0.0/100.0" skinid="ht_node"/>
+      <hotspot url="{node2}" id="Point01" tilt="0" pan="-260.34" title="Прихожая" description="" target="99.7/0.0/100.0" skinid="ht_node"/>
     </hotspots>
     <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
+      <sound keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3" mode="0" id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" loop="-1"/>
     </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
+    <transition zoomoutpause="0" zoomspeed="1" zoomin="0" softedge="0" zoomfov="20" type="crossdissolve" zoomafterinfov="90" zoomout="0" blendtime="0.3" zoomafteroutfov="20" blendcolor="0x000000" enabled="1"/>
+    <autorotate delay="6.00" returntohorizon="3.000" startloaded="0" useanimation="0" noderandom="0" nodefilter="" nodedelay="0.00" enabled="1" speed="0.040"/>
+    <soundstransition crossfade="0" transitiontime="2" enabled="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" speedwheel="1" hideabout="1" contextprojections="0" lockedwheel="0" invertwheel="0" lockedmouse="0" lockedkeyboardzoom="0" contextfullscreen="1" dblclickfullscreen="0" simulatemass="1" invertcontrol="1" rubberband="1" sensitivity="8"/>
   </panorama>
-  <panorama id="node4" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
+  <panorama hideabout="1" id="node5">
+    <input overlap="1" levelingroll="0" levelingpitch="0" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="4774" levelbias="0.400" width="4774" levelbiashidpi="1.000">
+      <level predecode="0" height="4774" width="4774" preload="0"/>
+      <level predecode="0" height="2387" width="2387" preload="0"/>
+      <level predecode="0" height="1193" width="1193" preload="0"/>
+      <level predecode="0" height="596" width="596" preload="0"/>
+      <level predecode="1" height="298" width="298" preload="1"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="0" pan="9" projection="4"/>
+      <flyin fov="100" tilt="0" pan="9" projection="4"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fov="130" scaletofit="1" tilt="90" pan="360" fovstereographic="270" fovfisheye="360"/>
     </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node4" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Гостиная" author="ShardakovDmitriy" info="" tags=""/>
+    <userdata author="ShardakovDmitriy" info="" latitude="" source="" datetime="22.12.2026 2:12" longitude="" customnodeid="" title="Гостиная" description="" tags="" nodeid="node5" copyright="ShardakovDmitriy" comment="" heading="0"/>
     <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point01" description="" pan="-257.85" target="77.1/-2.9/120.0" skinid="ht_node" tilt="0" url="{node1}" title="Прихожая"/>
-      <hotspot id="Point02" description="" pan="-0.22" target="0.0/0.0/120.0" skinid="ht_node" tilt="0" url="{node5}" title="Гостиная"/>
+      <label backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" width="180" background="1" bordercolor="0x000000" enabled="0" textalpha="1" border="1" borderradius="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot url="{node4}" id="Point01" tilt="0" pan="-357.28" title="Гостиная" description="" target="-179.3/0/100.0" skinid="ht_node"/>
+      <hotspot url="{node10}" id="Point02" tilt="0" pan="-167.19" title="Лоджия" description="" target="40.0/-15.0/100.0" skinid="ht_node"/>
     </hotspots>
     <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
+      <sound keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3" mode="0" id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" loop="-1"/>
     </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
+    <transition zoomoutpause="0" zoomspeed="1" zoomin="0" softedge="0" zoomfov="20" type="crossdissolve" zoomafterinfov="90" zoomout="0" blendtime="0.3" zoomafteroutfov="20" blendcolor="0x000000" enabled="1"/>
+    <autorotate delay="6.00" returntohorizon="3.000" startloaded="0" useanimation="0" noderandom="0" nodefilter="" nodedelay="0.00" enabled="1" speed="0.040"/>
+    <soundstransition crossfade="0" transitiontime="2" enabled="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" speedwheel="1" hideabout="1" contextprojections="0" lockedwheel="0" invertwheel="0" lockedmouse="0" lockedkeyboardzoom="0" contextfullscreen="1" dblclickfullscreen="0" simulatemass="1" invertcontrol="1" rubberband="1" sensitivity="8"/>
   </panorama>
-  <panorama id="node5" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
+  <panorama hideabout="1" id="node6">
+    <input overlap="1" levelingroll="0" levelingpitch="0" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="4774" levelbias="0.400" width="4774" levelbiashidpi="1.000">
+      <level predecode="0" height="4774" width="4774" preload="0"/>
+      <level predecode="0" height="2387" width="2387" preload="0"/>
+      <level predecode="0" height="1193" width="1193" preload="0"/>
+      <level predecode="0" height="596" width="596" preload="0"/>
+      <level predecode="1" height="298" width="298" preload="1"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="0" pan="5" projection="4"/>
+      <flyin fov="100" tilt="0" pan="5" projection="4"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fov="130" scaletofit="1" tilt="90" pan="360" fovstereographic="270" fovfisheye="360"/>
     </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node5" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Гостиная" author="ShardakovDmitriy" info="" tags=""/>
+    <userdata author="ShardakovDmitriy" info="" latitude="" source="" datetime="22.12.2026 2:12" longitude="" customnodeid="" title="Детская" description="" tags="" nodeid="node6" copyright="ShardakovDmitriy" comment="" heading="0"/>
     <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point01" description="" pan="-357.28" target="180.0/0.0/120.0" skinid="ht_node" tilt="0" url="{node4}" title="Гостиная"/>
-      <hotspot id="Point02" description="" pan="-167.19" target="-13.1/-18.2/120.0" skinid="ht_node" tilt="0" url="{node10}" title="Лоджия"/>
+      <label backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" width="180" background="1" bordercolor="0x000000" enabled="0" textalpha="1" border="1" borderradius="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot url="{node2}" id="Point01" tilt="0" pan="-180.91" title="Прихожая" description="" target="166.6/0.0/100.0" skinid="ht_node"/>
     </hotspots>
     <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
+      <sound keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3" mode="0" id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" loop="-1"/>
     </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
+    <transition zoomoutpause="0" zoomspeed="1" zoomin="0" softedge="0" zoomfov="20" type="crossdissolve" zoomafterinfov="90" zoomout="0" blendtime="0.3" zoomafteroutfov="20" blendcolor="0x000000" enabled="1"/>
+    <autorotate delay="6.00" returntohorizon="3.000" startloaded="0" useanimation="0" noderandom="0" nodefilter="" nodedelay="0.00" enabled="1" speed="0.040"/>
+    <soundstransition crossfade="0" transitiontime="2" enabled="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" speedwheel="1" hideabout="1" contextprojections="0" lockedwheel="0" invertwheel="0" lockedmouse="0" lockedkeyboardzoom="0" contextfullscreen="1" dblclickfullscreen="0" simulatemass="1" invertcontrol="1" rubberband="1" sensitivity="8"/>
   </panorama>
-  <panorama id="node6" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
+  <panorama hideabout="1" id="node8">
+    <input overlap="1" levelingroll="0" levelingpitch="0" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="4774" levelbias="0.400" width="4774" levelbiashidpi="1.000">
+      <level predecode="0" height="4774" width="4774" preload="0"/>
+      <level predecode="0" height="2387" width="2387" preload="0"/>
+      <level predecode="0" height="1193" width="1193" preload="0"/>
+      <level predecode="0" height="596" width="596" preload="0"/>
+      <level predecode="1" height="298" width="298" preload="1"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="0" pan="26" projection="4"/>
+      <flyin fov="100" tilt="0" pan="26" projection="4"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fov="130" scaletofit="1" tilt="90" pan="360" fovstereographic="270" fovfisheye="360"/>
     </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node6" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Детская" author="ShardakovDmitriy" info="" tags=""/>
+    <userdata author="ShardakovDmitriy" info="" latitude="" source="" datetime="22.12.2026 2:12" longitude="" customnodeid="" title="Спальня" description=" opendoor" tags="" nodeid="node8" copyright="ShardakovDmitriy" comment="" heading="0"/>
     <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point01" description="" pan="-180.91" target="167.5/0.0/120.0" skinid="ht_node" tilt="0" url="{node2}" title="Прихожая"/>
+      <label backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" width="180" background="1" bordercolor="0x000000" enabled="0" textalpha="1" border="1" borderradius="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot url="{node9}" id="Point01" tilt="0" pan="-194.79" title="Душевая комната" description="" target="143.0/0.0/100.0" skinid="ht_node"/>
+      <hotspot url="{node2}" id="Point01" tilt="0" pan="-159.43" title="Прихожая" description="" target="166.9/0/100.0" skinid="ht_node"/>
     </hotspots>
     <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
+      <sound keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3" mode="0" id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" loop="-1"/>
     </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
+    <transition zoomoutpause="0" zoomspeed="1" zoomin="0" softedge="0" zoomfov="20" type="crossdissolve" zoomafterinfov="90" zoomout="0" blendtime="0.3" zoomafteroutfov="20" blendcolor="0x000000" enabled="1"/>
+    <autorotate delay="6.00" returntohorizon="3.000" startloaded="0" useanimation="0" noderandom="0" nodefilter="" nodedelay="0.00" enabled="1" speed="0.040"/>
+    <soundstransition crossfade="0" transitiontime="2" enabled="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" speedwheel="1" hideabout="1" contextprojections="0" lockedwheel="0" invertwheel="0" lockedmouse="0" lockedkeyboardzoom="0" contextfullscreen="1" dblclickfullscreen="0" simulatemass="1" invertcontrol="1" rubberband="1" sensitivity="8"/>
   </panorama>
-  <panorama id="node7" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
+  <panorama hideabout="1" id="node9">
+    <input overlap="1" levelingroll="0" levelingpitch="0" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="4774" levelbias="0.400" width="4774" levelbiashidpi="1.000">
+      <level predecode="0" height="4774" width="4774" preload="0"/>
+      <level predecode="0" height="2387" width="2387" preload="0"/>
+      <level predecode="0" height="1193" width="1193" preload="0"/>
+      <level predecode="0" height="596" width="596" preload="0"/>
+      <level predecode="1" height="298" width="298" preload="1"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="0" pan="143" projection="4"/>
+      <flyin fov="100" tilt="0" pan="143" projection="4"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fov="130" scaletofit="1" tilt="90" pan="360" fovstereographic="270" fovfisheye="360"/>
     </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node7" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Спальня" author="ShardakovDmitriy" info="" tags=""/>
+    <userdata author="ShardakovDmitriy" info="" latitude="" source="" datetime="22.12.2026 2:12" longitude="" customnodeid="" title="Душевая комната" description="" tags="" nodeid="node9" copyright="ShardakovDmitriy" comment="" heading="0"/>
     <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point01" description="" pan="-161.21" target="167.5/0.0/120.0" skinid="ht_node" tilt="0" url="{node2}" title="Прихожая"/>
-      <hotspot id="Point01" description="" pan="-194.71" target="130.2/0.0/120.0" skinid="ht_node" tilt="0" url="{node9}" title="Душевая комната"/>
-      <polyhotspot id="PolyClosed" description="" target="176.9/0.0/120.0" bordercolor="0x0000ff" backgroundalpha="0.25098" backgroundcolor="0x0000ff" url="{node8}" title="Открыть двери" borderalpha="1">
-        <polystring>-182.62/23.88|-207.59/21.99|-207.91/-34.5|-182.4/-37.17</polystring>
-      </polyhotspot>
+      <label backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" width="180" background="1" bordercolor="0x000000" enabled="0" textalpha="1" border="1" borderradius="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot url="{node8}" id="Point01" tilt="0" pan="-23.97" title="Спальня" description="" target="26.0/0.0/100.0" skinid="ht_node"/>
     </hotspots>
     <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
+      <sound keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3" mode="0" id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" loop="-1"/>
     </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
+    <transition zoomoutpause="0" zoomspeed="1" zoomin="0" softedge="0" zoomfov="20" type="crossdissolve" zoomafterinfov="90" zoomout="0" blendtime="0.3" zoomafteroutfov="20" blendcolor="0x000000" enabled="1"/>
+    <autorotate delay="6.00" returntohorizon="3.000" startloaded="0" useanimation="0" noderandom="0" nodefilter="" nodedelay="0.00" enabled="1" speed="0.040"/>
+    <soundstransition crossfade="0" transitiontime="2" enabled="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" speedwheel="1" hideabout="1" contextprojections="0" lockedwheel="0" invertwheel="0" lockedmouse="0" lockedkeyboardzoom="0" contextfullscreen="1" dblclickfullscreen="0" simulatemass="1" invertcontrol="1" rubberband="1" sensitivity="8"/>
   </panorama>
-  <panorama id="node8" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
+  <panorama hideabout="1" id="node10">
+    <input overlap="1" levelingroll="0" levelingpitch="0" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="4774" levelbias="0.400" width="4774" levelbiashidpi="1.000">
+      <level predecode="0" height="4774" width="4774" preload="0"/>
+      <level predecode="0" height="2387" width="2387" preload="0"/>
+      <level predecode="0" height="1193" width="1193" preload="0"/>
+      <level predecode="0" height="596" width="596" preload="0"/>
+      <level predecode="1" height="298" width="298" preload="1"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="-15" pan="40" projection="4"/>
+      <flyin fov="100" tilt="-15" pan="40" projection="4"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fov="130" scaletofit="1" tilt="90" pan="360" fovstereographic="270" fovfisheye="360"/>
     </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node8" source="" description=" opendoor" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Спальня" author="ShardakovDmitriy" info="" tags=""/>
+    <userdata author="ShardakovDmitriy" info="" latitude="" source="" datetime="22.12.2026 2:12" longitude="" customnodeid="" title="Лоджия" description="" tags="" nodeid="node10" copyright="ShardakovDmitriy" comment="" heading="0"/>
     <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point01" description="" pan="-194.79" target="130.2/0.0/120.0" skinid="ht_node" tilt="0" url="{node9}" title="Душевая комната"/>
-      <hotspot id="Point01" description="" pan="-159.43" target="167.5/0.0/120.0" skinid="ht_node" tilt="0" url="{node2}" title="Прихожая"/>
-      <polyhotspot id="PolyOpen" description="" target="" bordercolor="0x0000ff" backgroundalpha="0.25098" backgroundcolor="0x0000ff" url="{node7}" title="Закрыть двери" borderalpha="1">
-        <polystring>-182.37/23.93|-206.55/22.19|-218.21/27.88|-218.09/-45.16|-204.46/-34.49|-182.72/-36.83</polystring>
-      </polyhotspot>
+      <label backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" width="180" background="1" bordercolor="0x000000" enabled="0" textalpha="1" border="1" borderradius="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot url="{node5}" id="Point01" tilt="0" pan="-341.45" title="Гостиная" description="" target="9.0/0.0/100.0" skinid="ht_node"/>
     </hotspots>
     <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
+      <sound keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3" mode="0" id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" loop="-1"/>
     </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
-  </panorama>
-  <panorama id="node9" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
-      <preview color="0x808080" strip="1"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
-    </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node9" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Душевая комната" author="ShardakovDmitriy" info="" tags=""/>
-    <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point01" description="" pan="-25.22" target="0.0/0.0/120.0" skinid="ht_node" tilt="0" url="{node7}" title="Спальня"/>
-    </hotspots>
-    <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
-    </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
-  </panorama>
-  <panorama id="node10" hideabout="1">
-    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" height="4774" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" width="4774" overlap="1" levelingpitch="0" levelingroll="0">
-      <level predecode="0" height="4774" preload="0" width="4774"/>
-      <level predecode="0" height="2387" preload="0" width="2387"/>
-      <level predecode="0" height="1193" preload="0" width="1193"/>
-      <level predecode="0" height="596" preload="0" width="596"/>
-      <level predecode="1" height="298" preload="1" width="298"/>
-      <preview color="0x808080" strip="1"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start pan="0" tilt="0" fov="100" projection="4"/>
-      <flyin pan="0" tilt="0" fov="100" projection="4"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fovfisheye="360" pan="360" tilt="90" fovstereographic="270" fov="120"/>
-    </view>
-    <userdata datetime="22.12.2026 2:12" nodeid="node10" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="ShardakovDmitriy" customnodeid="" title="Лоджия" author="ShardakovDmitriy" info="" tags=""/>
-    <hotspots wordwrap="1" height="20" width="180">
-      <label enabled="0" border="1" wordwrap="1" textalpha="1" textcolor="0x000000" bordercolor="0x000000" borderradius="1" height="20" background="1" backgroundalpha="1" width="180" backgroundcolor="0xffffff" borderalpha="1"/>
-      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" borderalpha="1" handcursor="1"/>
-      <hotspot id="Point01" description="" pan="-341.45" target="0.0/0.0/120.0" skinid="ht_node" tilt="0" url="{node5}" title="Гостиная"/>
-    </hotspots>
-    <media>
-      <sound id="legkiy-perehod-s-audio-na-titryi-39287" level="0.300" mode="0" loop="-1" keep="1" url="media/skin_snd_legkiy-perehod-s-audio-na-titryi-39287.mp3"/>
-    </media>
-    <transition enabled="1" zoomfov="20" zoomout="0" blendtime="0.3" zoomafteroutfov="20" zoomin="0" type="crossdissolve" blendcolor="0x000000" softedge="0" zoomspeed="1" zoomafterinfov="90" zoomoutpause="0"/>
-    <autorotate nodedelay="0.00" enabled="1" startloaded="1" speed="0.040" noderandom="0" nodefilter="" useanimation="0" delay="6.00" returntohorizon="3.000"/>
-    <soundstransition enabled="1" crossfade="0" transitiontime="2"/>
-    <animation useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
-    <control invertcontrol="1" sensitivity="8" contextfullscreen="1" rubberband="1" dblclickfullscreen="0" invertwheel="0" contextprojections="0" lockedmouse="0" lockedkeyboard="0" hideabout="1" speedwheel="1" lockedkeyboardzoom="0" lockedwheel="0" simulatemass="1"/>
+    <transition zoomoutpause="0" zoomspeed="1" zoomin="0" softedge="0" zoomfov="20" type="crossdissolve" zoomafterinfov="90" zoomout="0" blendtime="0.3" zoomafteroutfov="20" blendcolor="0x000000" enabled="1"/>
+    <autorotate delay="6.00" returntohorizon="3.000" startloaded="0" useanimation="0" noderandom="0" nodefilter="" nodedelay="0.00" enabled="1" speed="0.040"/>
+    <soundstransition crossfade="0" transitiontime="2" enabled="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" speedwheel="1" hideabout="1" contextprojections="0" lockedwheel="0" invertwheel="0" lockedmouse="0" lockedkeyboardzoom="0" contextfullscreen="1" dblclickfullscreen="0" simulatemass="1" invertcontrol="1" rubberband="1" sensitivity="8"/>
   </panorama>
   <masternode>
-    <userdata datetime="" nodeid="master" source="" description="" comment="" longitude="" latitude="" heading="0" copyright="" customnodeid="" title="" author="" info="" tags=""/>
+    <userdata author="" info="" latitude="" source="" datetime="" longitude="" customnodeid="" title="" description="" tags="" nodeid="master" copyright="" comment="" heading="0"/>
   </masternode>
 </tour>
